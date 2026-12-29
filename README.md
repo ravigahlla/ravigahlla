@@ -1,6 +1,6 @@
 ### Whetstone
 
-A daily training app for memory, mental arithmetic and focus, built with plain JavaScript. It installs to a phone and works offline.
+A daily training app for recall, calculations, and better focus, built with plain JavaScript. It installs to a phone and works offline.
 
 [![Screenshots of the Whetstone demo, showing today's session and progress](whetstone.jpg)](https://ravigahlla.github.io/whetstone/?demo)
 
